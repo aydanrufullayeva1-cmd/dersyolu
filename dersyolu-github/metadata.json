@@ -1,0 +1,8 @@
+{
+  "name": "DərsYolu — Repetitorluq İdarəetmə Platforması",
+  "description": "Müəllimlər, valideynlər və şagirdlər üçün Azərbaycan dilində dərs cədvəli, ödəniş izləmə, material paylaşımı və irəliləyiş platforması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
